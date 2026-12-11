@@ -1,6 +1,6 @@
 ![Museum Mysteries](https://raw.githubusercontent.com/iee-ihu-gr-coursem102/MuseumMysteries/main/frontend/img/logo/logo.png)
 
-Museum Mysteries – 1ο παραδοτέο
+# Museum Mysteries – 1ο παραδοτέο
 
 Εκπαιδευτικό παιχνίδι μυστηρίου πάνω σε πραγματικά εκθέματα της Europeana.
 Μάθημα ΜΒ101 · Ενδιάμεση παράδοση 13/12/2026
