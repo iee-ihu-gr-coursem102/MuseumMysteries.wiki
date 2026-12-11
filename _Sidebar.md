@@ -1,5 +1,5 @@
 **Museum Mysteries**
-
+<img src="https://raw.githubusercontent.com/iee-ihu-gr-coursem102/MuseumMysteries/main/frontend/img/logo/icon-512.png" width="80">
 [[Αρχική|Home]]
 
 **1ο παραδοτέο**
