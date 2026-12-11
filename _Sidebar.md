@@ -1,5 +1,3 @@
-<img src="https://raw.githubusercontent.com/iee-ihu-gr-coursem102/MuseumMysteries/main/frontend/img/logo/icon-512.png" width="80">
-
 **Museum Mysteries**
 
 [[Αρχική|Home]]
@@ -13,3 +11,5 @@
 6. [[Mockups|6. Mockups]]
 
 [Repository](https://github.com/iee-ihu-gr-coursem102/MuseumMysteries)
+
+<img src="https://raw.githubusercontent.com/iee-ihu-gr-coursem102/MuseumMysteries/main/frontend/img/logo/icon-512.png" width="80">
